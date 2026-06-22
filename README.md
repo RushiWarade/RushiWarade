@@ -13,11 +13,11 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently building **Ashdip ERP** — a multi-module ERP system (Spring Boot + Next.js + React Native)
+- 🔭 Currently building **ERP Software** — a multi-module ERP system (Spring Boot + Next.js + React Native)
 - 🛡️ I focus on **secure, role-based backends** with Spring Security & JWT authentication
 - 🐳 I ship with **Docker** and **CI/CD pipelines**
 - 💬 Ask me about **Java, Spring Boot, REST APIs, PostgreSQL, React & Next.js**
-- 📫 Reach me at **astechservices.in@gmail.com**
+- 📫 Reach me at **rushiwarade023@gmail.com**
 
 ---
 
@@ -77,7 +77,7 @@
 ### 🌐 Connect with Me
 
 <p align="left">
-  <a href="mailto:astechservices.in@gmail.com">
+  <a href="mailto:rushiwarade023@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
   </a>
   <a href="https://github.com/RushiWarade">
